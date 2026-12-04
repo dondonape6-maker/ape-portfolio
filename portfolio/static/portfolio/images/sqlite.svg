@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" role="img" aria-label="SQLite">
+  <path fill="#0f7895" d="M7 11c0-4 5.8-7 13-7s13 3 13 7v18c0 4-5.8 7-13 7S7 33 7 29z"/>
+  <ellipse cx="20" cy="11" fill="#86c5d6" rx="13" ry="7"/>
+  <path fill="none" stroke="#e5f5f8" stroke-opacity=".72" stroke-width="1.5" d="M7 20c0 4 5.8 7 13 7s13-3 13-7M7 28c0 4 5.8 7 13 7s13-3 13-7"/>
+  <path fill="#e5f5f8" d="M24 7c2-3 5-4 9-4-3 2-4 4-5 7 2-2 4-3 7-3-3 2-5 5-6 8h-4c1-3 1-5 0-8z"/>
+</svg>
