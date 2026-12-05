@@ -1,4 +1,306 @@
-Script ran on page and returned:
-```json
-"1: {% load static %}\n2: <!doctype html>\n3: <html lang=\"en\">\n4: <head>\n5:   <meta charset=\"utf-8\">\n6:   <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n7:   <meta name=\"theme-color\" content=\"#f3f1eb\">\n8:   <meta name=\"description\" content=\"Dondon Ape is a Computer Science student at Palawan State University exploring web development, thoughtful interfaces, and creative technology.\">\n9:   <title>Dondon Ape — Computer Science Student &amp; Creative Developer</title>\n10:   <link rel=\"preconnect\" href=\"https://fonts.googleapis.com\">\n11:   <link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin>\n12:   <link href=\"https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Poppins:wght@300;400;500;600;700&display=swap\" rel=\"stylesheet\">\n13:   <link rel=\"stylesheet\" href=\"{% static 'portfolio/css/style.css' %}\">\n14:   <script src=\"{% static 'portfolio/js/main.js' %}\" defer></script>\n15: </head>\n16: <body>\n17:   <a class=\"skip-link\" href=\"#main\">Skip to content</a>\n18: \n\n19:   <header class=\"site-header\" id=\"top\">\n20:     <div class=\"header-inner\">\n21:       <a class=\"wordmark\" href=\"#top\" aria-label=\"Dondon Ape, back to top\">d<span>.</span>ape</a>\n22:       <button class=\"menu-toggle\" type=\"button\" aria-expanded=\"false\" aria-controls=\"primary-nav\">\n23:         <span class=\"menu-toggle-label\">Menu</span>\n24:         <span class=\"menu-toggle-lines\" aria-hidden=\"true\"><i></i><i></i></span>\n25:       </button>\n26:       <nav class=\"primary-nav\" id=\"primary-nav\" aria-label=\"Main navigation\">\n27:         <a href=\"#about\">About</a>\n28:         <a href=\"#hobbies\">Beyond the screen</a>\n29:         <a href=\"#work\">Work</a>\n30:         <a href=\"#toolkit\">Toolkit</a>\n31:         <a href=\"#contact\">Contact</a>\n32:       </nav>\n33:       <a class=\"header-cta\" href=\"#contact\">Let’s talk <span aria-hidden=\"true\">↗</span></a>\n34:     </div>\n35:   </header>\n36: \n\n37:   <main id=\"main\">\n38:     <section class=\"hero section-shell\" aria-labelledby=\"hero-title\">\n39:       <div class=\"hero-copy\">\n40:         <p class=\"eyebrow\"><span class=\"eyebrow-dot\"></span> Computer Science student <span class=\"eyebrow-divider\">/</span> Palawan, PH</p>\n41:         <h1 id=\"hero-title\">A little bit of <em>curiosity.</em><br>A whole lot of <span class=\"hero-highlight\">possibility.</span></h1>\n42:         <p class=\"hero-intro\">Hi, I’m <strong>Dondon Ape</strong> — a student, creative thinker, and aspiring web developer learning to make useful things feel a little more human.</p>\n43:         <div class=\"hero-actions\">\n44:           <a class=\"button button-dark\" href=\"#work\">Explore my work <span aria-hidden=\"true\">↘</span></a>\n45:           <a class=\"button button-quiet\" href=\"#about\">A little about me <span aria-hidden=\"true\">↗</span></a>\n46:         </div>\n47:         <div class=\"hero-note\">\n48:           <span class=\"note-mark\" aria-hidden=\"true\">✳</span>\n49:           <span>Currently learning, always making.</span>\n50:         </div>\n51:       </div>\n52: \n\n53:       <div class=\"hero-art-wrap\" aria-label=\"Portrait of Dondon Ape\">\n54:         <div class=\"hero-art-backdrop\"></div>\n55:         <span class=\"art-label art-label-top\">MADE OF IDEAS <span>✳</span></span>\n56:         <img class=\"hero-portrait\" src=\"{% static 'portfolio/images/dondon-portrait.jpg' %}\" alt=\"Portrait of Dondon Ape\">\n57:         <div class=\"floating-tool floating-tool-figma\">\n58:           <img src=\"{% static 'portfolio/images/figma.svg' %}\" alt=\"\" width=\"24\" height=\"24\">\n59:           <span>Figma</span>\n60:         </div>\n61:         <div class=\"floating-tool floating-tool-code\">\n62:           <span class=\"code-symbol\" aria-hidden=\"true\">&lt;/&gt;</span>\n63:           <span>Web curious</span>\n64:         </div>\n65:         <span class=\"art-label art-label-bottom\">DESIGN · LEARN · REPEAT</span>\n66:         <span class=\"hero-art-stamp\" aria-hidden=\"true\">DA</span>\n67:       </div>\n68:       <a class=\"scroll-cue\" href=\"#about\"><span></span> Scroll to explore</a>\n69:       <span class=\"hero-index\" aria-hidden=\"true\">01 — 05</span>\n70:     </section>\n71: \n\n72:     <div class=\"ticker\" aria-label=\"Design, build, and make something meaningful\">\n73:       <div class=\"ticker-track\" aria-hidden=\"true\">\n74:         <span>Design with intention</span><i>✳</i><span>Build with curiosity</span><i>✳</i>\n75:         <span>Make something meaningful</span><i>✳</i><span>Design with intention</span><i>✳</i>\n76:         <span>Build with curiosity</span><i>✳</i><span>Make something meaningful</span><i>✳</i>\n77:       </div>\n78:     </div>\n79: \n\n80:     <section class=\"about section-shell section-space\" id=\"about\" aria-labelledby=\"about-title\">\n81:       <div class=\"section-kicker\"><span>01</span><span class=\"kicker-rule\"></span><span>THE PERSON BEHIND THE PIXELS</span></div>\n82:       <div class=\"about-grid\">\n83:         <div class=\"about-heading\">\n84:           <p class=\"eyebrow\">A little introduction</p>\n85:           <h2 id=\"about-title\">Curious by nature.<br><em>Creative by choice.</em></h2>\n86:           <div class=\"about-doodle\" aria-hidden=\"true\">✳</div>\n87:         </div>\n88:         <div class=\"about-copy\">\n89:           <p class=\"lead-copy\">I’m Dondon, a Bachelor of Science in Computer Science student at <strong>Palawan State University.</strong></p>\n90:           <p>I’m passionate about technology, creativity, and learning new things — especially web development. I enjoy exploring ideas, improving my skills, and discovering how technology can create useful, meaningful digital experiences.</p>\n91:           <p>Every new project is a chance to learn something, make something, and move a little closer to a future in tech.</p>\n92:           <a class=\"text-link\" href=\"#contact\">Have a project in mind? <span aria-hidden=\"true\">↗</span></a>\n93:         </div>\n94:       </div>\n95:       <dl class=\"profile-facts\">\n96:         <div class=\"profile-fact\"><dt>Currently studying</dt><dd>B.S. Computer Science</dd></div>\n97:         <div class=\"profile-fact\"><dt>At</dt><dd>Palawan State University</dd></div>\n98:         <div class=\"profile-fact\"><dt>Based in</dt><dd>Canipaan, Rizal, Palawan</dd></div>\n99:         <div class=\"profile-fact\"><dt>Interested in</dt><dd>Web &amp; UI design</dd></div>\n100:       </dl>\n101:     </section>\n102: \n\n103:     <section class=\"hobbies section-shell section-space\" id=\"hobbies\" aria-labelledby=\"hobbies-title\">\n104:       <div class=\"section-kicker\"><span>02</span><span class=\"kicker-rule\"></span><span>OUTSIDE THE ALGORITHM</span></div>\n105:       <div class=\"hobbies-grid\">\n106:         <div class=\"hobbies-copy\">\n107:           <p class=\"eyebrow\">Beyond the screen</p>\n108:           <h2 id=\"hobbies-title\">A good life has<br><em>more than one tab.</em></h2>\n109:           <p class=\"hobby-description\" data-hobby-description>Gaming helps me unwind, connect with people, and keep my strategy and teamwork sharp.</p>\n110:           <div class=\"hobby-tabs\" role=\"group\" aria-label=\"Choose a hobby\">\n111:             <button type=\"button\" class=\"hobby-tab is-active\" data-hobby=\"gaming\" aria-pressed=\"true\">Online games</button>\n112:             <button type=\"button\" class=\"hobby-tab\" data-hobby=\"cooking\" aria-pressed=\"false\">Cooking</button>\n113:           </div>\n114:           <span class=\"hobby-counter\"><span data-hobby-counter>01</span> <i>/</i> 02</span>\n115:         </div>\n116:         <div class=\"hobby-art\" data-scene=\"gaming\" aria-live=\"polite\" aria-label=\"Illustration of the selected hobby\">\n117:           <div class=\"hobby-sun\"></div>\n118:           <div class=\"hobby-orbit hobby-orbit-one\"></div>\n119:           <div class=\"hobby-orbit hobby-orbit-two\"></div>\n120:           <div class=\"hobby-object object-game\" aria-hidden=\"true\">\n121:             <span class=\"game-stick\"></span><span class=\"game-cross\">+</span>\n122:             <span class=\"game-button game-button-one\"></span><span class=\"game-button game-button-two\"></span>\n123:           </div>\n124:           <div class=\"hobby-object object-cooking\" aria-hidden=\"true\">\n125:             <span class=\"pan-handle\"></span><span class=\"pan-body\"></span>\n126:             <span class=\"pan-food pan-food-one\"></span><span class=\"pan-food pan-food-two\"></span>\n127:             <span class=\"pan-steam\"></span>\n128:           </div>\n129:           <span class=\"hobby-art-caption\" data-hobby-caption>GAME ON, WORRIES OFF</span>\n130:           <span class=\"hobby-art-number\" data-hobby-art-number>01</span>\n131:           <span class=\"hobby-sparkle sparkle-one\" aria-hidden=\"true\">✳</span>\n132:           <span class=\"hobby-sparkle sparkle-two\" aria-hidden=\"true\">✦</span>\n133:         </div>\n134:       </div>\n135:     </section>\n136: \n\n137:     <section class=\"work section-shell section-space\" id=\"work\" aria-labelledby=\"work-title\">\n138:       <div class=\"section-kicker\"><span>03</span><span class=\"kicker-rule\"></span><span>IDEAS IN PROGRESS</span></div>\n139:       <div class=\"section-heading-row\">\n140:         <div>\n141:           <p class=\"eyebrow\">Selected explorations</p>\n142:           <h2 id=\"work-title\">Small steps.<br><em>Good things ahead.</em></h2>\n143:         </div>\n144:         <p class=\"section-side-note\">A few concept explorations and practice projects — part of my learning journey, and just the beginning.</p>\n145:       </div>\n146:       <div class=\"project-grid\">\n147:         <article class=\"project-card project-card-lilac\">\n148:           <button class=\"project-open\" type=\"button\" data-project-title=\"Campus Connect\" data-project-copy=\"A student-community app concept for finding campus events, sharing useful information, and helping classmates connect. This is a UI practice concept, created while exploring clear, friendly interfaces.\" aria-label=\"View Campus Connect concept details\">\n149:             <span class=\"project-art project-art-campus\" aria-hidden=\"true\">\n150:               <span class=\"campus-window\"><span class=\"window-dots\">● ● ●</span><span class=\"window-title\">your campus, closer.</span><span class=\"window-card card-one\"></span><span class=\"window-card card-two\"></span><span class=\"window-card card-three\"></span></span>\n151:               <span class=\"art-orb orb-one\"></span><span class=\"art-orb orb-two\"></span>\n152:               <span class=\"project-view\">View concept <i>↗</i></span>\n153:             </span>\n154:             <span class=\"project-meta\"><span>UI exploration · Concept</span><span>01 / 03</span></span>\n155:             <span class=\"project-title\">Campus Connect <i aria-hidden=\"true\">↗</i></span>\n156:             <span class=\"project-description\">A friendlier digital home for campus life.</span>\n157:           </button>\n158:         </article>\n159:         <article class=\"project-card project-card-peach\">\n160:           <button class=\"project-open\" type=\"button\" data-project-title=\"Kusina Journal\" data-project-copy=\"A recipe-journal app concept inspired by the joy of cooking, trying new recipes, and keeping favorite dishes in one place. A visual design exploration, not a released product.\" aria-label=\"View Kusina Journal concept details\">\n161:             <span class=\"project-art project-art-kusina\" aria-hidden=\"true\">\n162:               <span class=\"recipe-page\"><span class=\"recipe-tag\">SOMETHING GOOD</span><span class=\"recipe-serif\">Made<br>with care.</span><span class=\"recipe-line\"></span><span class=\"recipe-circle\"></span></span>\n163:               <span class=\"recipe-sticker\">FRESH<br>&amp; GOOD</span>\n164:               <span class=\"project-view\">View concept <i>↗</i></span>\n165:             </span>\n166:             <span class=\"project-meta\"><span>Product design · Concept</span><span>02 / 03</span></span>\n167:             <span class=\"project-title\">Kusina Journal <i aria-hidden=\"true\">↗</i></span>\n168:             <span class=\"project-description\">A little home for recipes worth keeping.</span>\n169:           </button>\n170:         </article>\n171:         <article class=\"project-card project-card-blue\">\n172:           <button class=\"project-open\" type=\"button\" data-project-title=\"Personal Portfolio\" data-project-copy=\"This portfolio is an ongoing learning project: using Django, SQLite, HTML, CSS, and vanilla JavaScript to bring a personal website from idea to working experience.\" aria-label=\"View Personal Portfolio project details\">\n173:             <span class=\"project-art project-art-portfolio\" aria-hidden=\"true\">\n174:               <span class=\"portfolio-browser\"><span class=\"browser-bar\"><i></i><i></i><i></i></span><span class=\"browser-content\"><span class=\"browser-overline\">HELLO, WORLD</span><span class=\"browser-heading\">A little bit of<br><em>possibility.</em></span><span class=\"browser-button\"></span><span class=\"browser-avatar\"></span></span></span>\n175:               <span class=\"portfolio-star\">✳</span>\n176:               <span class=\"project-view\">View details <i>↗</i></span>\n177:             </span>\n178:             <span class=\"project-meta\"><span>Web development · In progress</span><span>03 / 03</span></span>\n179:             <span class=\"project-title\">Personal Portfolio <i aria-hidden=\"true\">↗</i></span>\n180:             <span class=\"project-description\">A place to share what I’m learning.</span>\n181:           </button>\n182:         </article>\n183:       </div>\n184:       <p class=\"work-footnote\"><span aria-hidden=\"true\">✳</span> Always building. Always learning.</p>\n185:     </section>\n186: \n\n187:     <section class=\"toolkit section-space\" id=\"toolkit\" aria-labelledby=\"toolkit-title\">\n188:       <div class=\"toolkit-inner section-shell\">\n189:         <div class=\"section-kicker\"><span>04</span><span class=\"kicker-rule\"></span><span>MY CREATIVE STARTING POINT</span></div>\n190:         <div class=\"toolkit-heading\">\n191:           <div>\n192:             <p class=\"eyebrow\">The toolkit</p>\n193:             <h2 id=\"toolkit-title\">Tools in my <em>corner.</em></h2>\n194:           </div>\n195:           <p>Still learning, always exploring — these are the tools I use to bring ideas to life.</p>\n196:         </div>\n197:         <div class=\"toolkit-groups\">\n198:           <div class=\"toolkit-group\">\n199:             <div class=\"toolkit-group-heading\"><h3>Design &amp; creative</h3><span>01 — 03</span></div>\n200:             <div class=\"tool-list\">\n201:               <div class=\"tool-item\"><img src=\"{% static 'portfolio/images/figma.svg' %}\" alt=\"\" width=\"34\" height=\"34\"><span>Figma</span><small>Interface design</small><span class=\"tool-arrow\">↗</span></div>\n202:               <div class=\"tool-item\"><img src=\"{% static 'portfolio/images/photoshop.svg' %}\" alt=\"\" width=\"34\" height=\"34\"><span>Photoshop</span><small>Image editing</small><span class=\"tool-arrow\">↗</span></div>\n203:               <div class=\"tool-item\"><img src=\"{% static 'portfolio/images/premiere.svg' %}\" alt=\"\" width=\"34\" height=\"34\"><span>Video editing</span><small>Creative editing</small><span class=\"tool-arrow\">↗</span></div>\n204:             </div>\n205:           </div>\n206:           <div class=\"toolkit-group\">\n207:             <div class=\"toolkit-group-heading\"><h3>Web &amp; development</h3><span>04 — 08</span></div>\n208:             <div class=\"tool-list\">\n209:               <div class=\"tool-item\"><img src=\"{% static 'portfolio/images/django.svg' %}\" alt=\"\" width=\"34\" height=\"34\"><span>Django</span><small>Web framework</small><span class=\"tool-arrow\">↗</span></div>\n210:               <div class=\"tool-item\"><img src=\"{% static 'portfolio/images/javascript.svg' %}\" alt=\"\" width=\"34\" height=\"34\"><span>JavaScript</span><small>Vanilla JS</small><span class=\"tool-arrow\">↗</span></div>\n211:               <div class=\"tool-item\"><img src=\"{% static 'portfolio/images/html5.svg' %}\" alt=\"\" width=\"34\" height=\"34\"><span>HTML5</span><small>Markup</small><span class=\"tool-arrow\">↗</span></div>\n212:               <div class=\"tool-item\"><img src=\"{% static 'portfolio/images/css3.svg' %}\" alt=\"\" width=\"34\" height=\"34\"><span>CSS3</span><small>Styling</small><span class=\"tool-arrow\">↗</span></div>\n213:               <div class=\"tool-item\"><img src=\"{% static 'portfolio/images/sqlite.svg' %}\" alt=\"\" width=\"34\" height=\"34\"><span>SQLite</span><small>Database</small><span class=\"tool-arrow\">↗</span></div>\n214:             </div>\n215:           </div>\n216:         </div>\n217:         <div class=\"toolkit-footer\"><span>Made with curiosity.</span><span>Still room to grow <i aria-hidden=\"true\">✳</i></span></div>\n218:       </div>\n219:     </section>\n220: \n\n221:     <section class=\"contact section-shell section-space\" id=\"contact\" aria-labelledby=\"contact-title\">\n222:       <div class=\"section-kicker\"><span>05</span><span class=\"kicker-rule\"></span><span>THE NEXT GOOD THING STARTS HERE</span></div>\n223:       <div class=\"contact-grid\">\n224:         <div class=\"contact-copy\">\n225:           <p class=\"eyebrow\">Say hello</p>\n226:           <h2 id=\"contact-title\">Let’s make<br><em>something matter.</em></h2>\n227:           <p>Have an idea, a question, or just want to say hi? I’d love to hear from you.</p>\n228:           <a class=\"contact-email\" href=\"mailto:dondonape6@gmail.com\">dondonape6@gmail.com <span aria-hidden=\"true\">↗</span></a>\n229:           <a class=\"contact-phone\" href=\"tel:+639106925884\">+63 910 692 5884</a>\n230:           <span class=\"contact-note\"><i aria-hidden=\"true\"></i> Open to conversations and new ideas</span>\n231:         </div>\n232:         <div class=\"contact-form-wrap\">\n233:           {% if messages %}\n234:             {% for message in messages %}\n235:               <p class=\"form-notice form-notice-{{ message.tags }}\" role=\"status\">{{ message }}</p>\n236:             {% endfor %}\n237:           {% endif %}\n238:           {% if form_available %}\n239:             <form class=\"contact-form\" method=\"post\" action=\"{% url 'home' %}#contact\" novalidate>\n240:               {% csrf_token %}\n241:               <div class=\"honeypot-field\" aria-hidden=\"true\">{{ contact_form.website }}</div>\n242:               <div class=\"field-row\">\n243:                 <div class=\"form-field\">\n244:                   <label for=\"{{ contact_form.name.id_for_label }}\">Your name</label>\n245:                   {{ contact_form.name }}\n246:                   {% for error in contact_form.name.errors %}<span class=\"field-error\">{{ error }}</span>{% endfor %}\n247:                 </div>\n248:                 <div class=\"form-field\">\n249:                   <label for=\"{{ contact_form.email.id_for_label }}\">Your email</label>\n250:                   {{ contact_form.email }}\n251:                   {% for error in contact_form.email.errors %}<span class=\"field-error\">{{ error }}</span>{% endfor %}\n252:                 </div>\n253:               </div>\n254:               <div class=\"form-field\">\n255:                 <label for=\"{{ contact_form.message.id_for_label }}\">A few words</label>\n256:                 {{ contact_form.message }}\n257:                 {% for error in contact_form.message.errors %}<span class=\"field-error\">{{ error }}</span>{% endfor %}\n258:               </div>\n259:               {% if contact_form.website.errors %}\n260:                 <p class=\"field-error\" role=\"alert\">We couldn’t send that message. Please try again.</p>\n261:               {% endif %}\n262:               <button class=\"button button-dark form-submit\" type=\"submit\">Send a little hello <span aria-hidden=\"true\">↗</span></button>\n263:               <p class=\"form-footnote\">Your note is saved, and I’ll be in touch.</p>\n264:             </form>\n265:           {% else %}\n266:             <div class=\"form-unavailable\" role=\"status\">\n267:               <span class=\"unavailable-icon\" aria-hidden=\"true\">↗</span>\n268:               <h3>The message form is on its way.</h3>\n269:               <p>Direct contact form messages need a persistent database to be safely received. Please email me in the meantime.</p>\n270:               <a class=\"text-link\" href=\"mailto:dondonape6@gmail.com\">Email Dondon <span aria-hidden=\"true\">↗</span></a>\n271:             </div>\n272:           {% endif %}\n273:         </div>\n274:       </div>\n275:     </section>\n276:   </main>\n277: \n\n278:   <footer class=\"site-footer\">\n279:     <div class=\"footer-inner section-shell\">\n280:       <a class=\"wordmark footer-wordmark\" href=\"#top\" aria-label=\"Back to top\">d<span>.</span>ape</a>\n281:       <span>Made with a little curiosity in Palawan.</span>\n282:       <a href=\"#top\" class=\"back-to-top\">Back to the top <span aria-hidden=\"true\">↑</span></a>\n283:       <span class=\"footer-credit\">© {% now \"Y\" %} Dondon Ape</span>\n284:     </div>\n285:   </footer>\n286: \n\n287:   <dialog class=\"project-dialog\" aria-labelledby=\"dialog-title\">\n288:     <button class=\"dialog-close\" type=\"button\" aria-label=\"Close project details\">×</button>\n289:     <p class=\"eyebrow\">A little more about the idea</p>\n290:     <h2 id=\"dialog-title\"></h2>\n291:     <p class=\"dialog-copy\"></p>\n292:     <button class=\"button button-dark dialog-done\" type=\"button\">Got it <span aria-hidden=\"true\">↗</span></button>\n293:   </dialog>\n294: </body>\n295: </html>"
-```
+{% load static %}
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f3f1eb">
+  <meta name="description" content="Dondon Ape is a Computer Science student at Palawan State University exploring web development, thoughtful interfaces, and creative technology.">
+  <title>Dondon Ape — Computer Science Student &amp; Creative Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{% static 'portfolio/css/style.css' %}">
+  <script src="{% static 'portfolio/js/main.js' %}" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+
+  <header class="site-header" id="top">
+    <div class="header-inner">
+      <a class="wordmark" href="#top" aria-label="Dondon Ape, back to top">d<span>.</span>ape</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+        <span class="menu-toggle-label">Menu</span>
+        <span class="menu-toggle-lines" aria-hidden="true"><i></i><i></i></span>
+      </button>
+      <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#hobbies">Beyond the screen</a>
+        <a href="#work">Work</a>
+        <a href="#toolkit">Toolkit</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a class="header-cta" href="#contact">Let’s talk <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+
+
+  <main id="main">
+    <section class="hero section-shell" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-dot"></span> Computer Science student <span class="eyebrow-divider">/</span> Palawan, PH</p>
+        <h1 id="hero-title">A little bit of <em>curiosity.</em><br>A whole lot of <span class="hero-highlight">possibility.</span></h1>
+        <p class="hero-intro">Hi, I’m <strong>Dondon Ape</strong> — a student, creative thinker, and aspiring web developer learning to make useful things feel a little more human.</p>
+        <div class="hero-actions">
+          <a class="button button-dark" href="#work">Explore my work <span aria-hidden="true">↘</span></a>
+          <a class="button button-quiet" href="#about">A little about me <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="hero-note">
+          <span class="note-mark" aria-hidden="true">✳</span>
+          <span>Currently learning, always making.</span>
+        </div>
+      </div>
+
+
+      <div class="hero-art-wrap" aria-label="Portrait of Dondon Ape">
+        <div class="hero-art-backdrop"></div>
+        <span class="art-label art-label-top">MADE OF IDEAS <span>✳</span></span>
+        <img class="hero-portrait" src="{% static 'portfolio/images/dondon-portrait.jpg' %}" alt="Portrait of Dondon Ape">
+        <div class="floating-tool floating-tool-figma">
+          <img src="{% static 'portfolio/images/figma.svg' %}" alt="" width="24" height="24">
+          <span>Figma</span>
+        </div>
+        <div class="floating-tool floating-tool-code">
+          <span class="code-symbol" aria-hidden="true">&lt;/&gt;</span>
+          <span>Web curious</span>
+        </div>
+        <span class="art-label art-label-bottom">DESIGN · LEARN · REPEAT</span>
+        <span class="hero-art-stamp" aria-hidden="true">DA</span>
+      </div>
+      <a class="scroll-cue" href="#about"><span></span> Scroll to explore</a>
+      <span class="hero-index" aria-hidden="true">01 — 05</span>
+    </section>
+
+
+    <div class="ticker" aria-label="Design, build, and make something meaningful">
+      <div class="ticker-track" aria-hidden="true">
+        <span>Design with intention</span><i>✳</i><span>Build with curiosity</span><i>✳</i>
+        <span>Make something meaningful</span><i>✳</i><span>Design with intention</span><i>✳</i>
+        <span>Build with curiosity</span><i>✳</i><span>Make something meaningful</span><i>✳</i>
+      </div>
+    </div>
+
+
+    <section class="about section-shell section-space" id="about" aria-labelledby="about-title">
+      <div class="section-kicker"><span>01</span><span class="kicker-rule"></span><span>THE PERSON BEHIND THE PIXELS</span></div>
+      <div class="about-grid">
+        <div class="about-heading">
+          <p class="eyebrow">A little introduction</p>
+          <h2 id="about-title">Curious by nature.<br><em>Creative by choice.</em></h2>
+          <div class="about-doodle" aria-hidden="true">✳</div>
+        </div>
+        <div class="about-copy">
+          <p class="lead-copy">I’m Dondon, a Bachelor of Science in Computer Science student at <strong>Palawan State University.</strong></p>
+          <p>I’m passionate about technology, creativity, and learning new things — especially web development. I enjoy exploring ideas, improving my skills, and discovering how technology can create useful, meaningful digital experiences.</p>
+          <p>Every new project is a chance to learn something, make something, and move a little closer to a future in tech.</p>
+          <a class="text-link" href="#contact">Have a project in mind? <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <dl class="profile-facts">
+        <div class="profile-fact"><dt>Currently studying</dt><dd>B.S. Computer Science</dd></div>
+        <div class="profile-fact"><dt>At</dt><dd>Palawan State University</dd></div>
+        <div class="profile-fact"><dt>Based in</dt><dd>Canipaan, Rizal, Palawan</dd></div>
+        <div class="profile-fact"><dt>Interested in</dt><dd>Web &amp; UI design</dd></div>
+      </dl>
+    </section>
+
+
+    <section class="hobbies section-shell section-space" id="hobbies" aria-labelledby="hobbies-title">
+      <div class="section-kicker"><span>02</span><span class="kicker-rule"></span><span>OUTSIDE THE ALGORITHM</span></div>
+      <div class="hobbies-grid">
+        <div class="hobbies-copy">
+          <p class="eyebrow">Beyond the screen</p>
+          <h2 id="hobbies-title">A good life has<br><em>more than one tab.</em></h2>
+          <p class="hobby-description" data-hobby-description>Gaming helps me unwind, connect with people, and keep my strategy and teamwork sharp.</p>
+          <div class="hobby-tabs" role="group" aria-label="Choose a hobby">
+            <button type="button" class="hobby-tab is-active" data-hobby="gaming" aria-pressed="true">Online games</button>
+            <button type="button" class="hobby-tab" data-hobby="cooking" aria-pressed="false">Cooking</button>
+          </div>
+          <span class="hobby-counter"><span data-hobby-counter>01</span> <i>/</i> 02</span>
+        </div>
+        <div class="hobby-art" data-scene="gaming" aria-live="polite" aria-label="Illustration of the selected hobby">
+          <div class="hobby-sun"></div>
+          <div class="hobby-orbit hobby-orbit-one"></div>
+          <div class="hobby-orbit hobby-orbit-two"></div>
+          <div class="hobby-object object-game" aria-hidden="true">
+            <span class="game-stick"></span><span class="game-cross">+</span>
+            <span class="game-button game-button-one"></span><span class="game-button game-button-two"></span>
+          </div>
+          <div class="hobby-object object-cooking" aria-hidden="true">
+            <span class="pan-handle"></span><span class="pan-body"></span>
+            <span class="pan-food pan-food-one"></span><span class="pan-food pan-food-two"></span>
+            <span class="pan-steam"></span>
+          </div>
+          <span class="hobby-art-caption" data-hobby-caption>GAME ON, WORRIES OFF</span>
+          <span class="hobby-art-number" data-hobby-art-number>01</span>
+          <span class="hobby-sparkle sparkle-one" aria-hidden="true">✳</span>
+          <span class="hobby-sparkle sparkle-two" aria-hidden="true">✦</span>
+        </div>
+      </div>
+    </section>
+
+
+    <section class="work section-shell section-space" id="work" aria-labelledby="work-title">
+      <div class="section-kicker"><span>03</span><span class="kicker-rule"></span><span>IDEAS IN PROGRESS</span></div>
+      <div class="section-heading-row">
+        <div>
+          <p class="eyebrow">Selected explorations</p>
+          <h2 id="work-title">Small steps.<br><em>Good things ahead.</em></h2>
+        </div>
+        <p class="section-side-note">A few concept explorations and practice projects — part of my learning journey, and just the beginning.</p>
+      </div>
+      <div class="project-grid">
+        <article class="project-card project-card-lilac">
+          <button class="project-open" type="button" data-project-title="Campus Connect" data-project-copy="A student-community app concept for finding campus events, sharing useful information, and helping classmates connect. This is a UI practice concept, created while exploring clear, friendly interfaces." aria-label="View Campus Connect concept details">
+            <span class="project-art project-art-campus" aria-hidden="true">
+              <span class="campus-window"><span class="window-dots">● ● ●</span><span class="window-title">your campus, closer.</span><span class="window-card card-one"></span><span class="window-card card-two"></span><span class="window-card card-three"></span></span>
+              <span class="art-orb orb-one"></span><span class="art-orb orb-two"></span>
+              <span class="project-view">View concept <i>↗</i></span>
+            </span>
+            <span class="project-meta"><span>UI exploration · Concept</span><span>01 / 03</span></span>
+            <span class="project-title">Campus Connect <i aria-hidden="true">↗</i></span>
+            <span class="project-description">A friendlier digital home for campus life.</span>
+          </button>
+        </article>
+        <article class="project-card project-card-peach">
+          <button class="project-open" type="button" data-project-title="Kusina Journal" data-project-copy="A recipe-journal app concept inspired by the joy of cooking, trying new recipes, and keeping favorite dishes in one place. A visual design exploration, not a released product." aria-label="View Kusina Journal concept details">
+            <span class="project-art project-art-kusina" aria-hidden="true">
+              <span class="recipe-page"><span class="recipe-tag">SOMETHING GOOD</span><span class="recipe-serif">Made<br>with care.</span><span class="recipe-line"></span><span class="recipe-circle"></span></span>
+              <span class="recipe-sticker">FRESH<br>&amp; GOOD</span>
+              <span class="project-view">View concept <i>↗</i></span>
+            </span>
+            <span class="project-meta"><span>Product design · Concept</span><span>02 / 03</span></span>
+            <span class="project-title">Kusina Journal <i aria-hidden="true">↗</i></span>
+            <span class="project-description">A little home for recipes worth keeping.</span>
+          </button>
+        </article>
+        <article class="project-card project-card-blue">
+          <button class="project-open" type="button" data-project-title="Personal Portfolio" data-project-copy="This portfolio is an ongoing learning project: using Django, SQLite, HTML, CSS, and vanilla JavaScript to bring a personal website from idea to working experience." aria-label="View Personal Portfolio project details">
+            <span class="project-art project-art-portfolio" aria-hidden="true">
+              <span class="portfolio-browser"><span class="browser-bar"><i></i><i></i><i></i></span><span class="browser-content"><span class="browser-overline">HELLO, WORLD</span><span class="browser-heading">A little bit of<br><em>possibility.</em></span><span class="browser-button"></span><span class="browser-avatar"></span></span></span>
+              <span class="portfolio-star">✳</span>
+              <span class="project-view">View details <i>↗</i></span>
+            </span>
+            <span class="project-meta"><span>Web development · In progress</span><span>03 / 03</span></span>
+            <span class="project-title">Personal Portfolio <i aria-hidden="true">↗</i></span>
+            <span class="project-description">A place to share what I’m learning.</span>
+          </button>
+        </article>
+      </div>
+      <p class="work-footnote"><span aria-hidden="true">✳</span> Always building. Always learning.</p>
+    </section>
+
+
+    <section class="toolkit section-space" id="toolkit" aria-labelledby="toolkit-title">
+      <div class="toolkit-inner section-shell">
+        <div class="section-kicker"><span>04</span><span class="kicker-rule"></span><span>MY CREATIVE STARTING POINT</span></div>
+        <div class="toolkit-heading">
+          <div>
+            <p class="eyebrow">The toolkit</p>
+            <h2 id="toolkit-title">Tools in my <em>corner.</em></h2>
+          </div>
+          <p>Still learning, always exploring — these are the tools I use to bring ideas to life.</p>
+        </div>
+        <div class="toolkit-groups">
+          <div class="toolkit-group">
+            <div class="toolkit-group-heading"><h3>Design &amp; creative</h3><span>01 — 03</span></div>
+            <div class="tool-list">
+              <div class="tool-item"><img src="{% static 'portfolio/images/figma.svg' %}" alt="" width="34" height="34"><span>Figma</span><small>Interface design</small><span class="tool-arrow">↗</span></div>
+              <div class="tool-item"><img src="{% static 'portfolio/images/photoshop.svg' %}" alt="" width="34" height="34"><span>Photoshop</span><small>Image editing</small><span class="tool-arrow">↗</span></div>
+              <div class="tool-item"><img src="{% static 'portfolio/images/premiere.svg' %}" alt="" width="34" height="34"><span>Video editing</span><small>Creative editing</small><span class="tool-arrow">↗</span></div>
+            </div>
+          </div>
+          <div class="toolkit-group">
+            <div class="toolkit-group-heading"><h3>Web &amp; development</h3><span>04 — 08</span></div>
+            <div class="tool-list">
+              <div class="tool-item"><img src="{% static 'portfolio/images/django.svg' %}" alt="" width="34" height="34"><span>Django</span><small>Web framework</small><span class="tool-arrow">↗</span></div>
+              <div class="tool-item"><img src="{% static 'portfolio/images/javascript.svg' %}" alt="" width="34" height="34"><span>JavaScript</span><small>Vanilla JS</small><span class="tool-arrow">↗</span></div>
+              <div class="tool-item"><img src="{% static 'portfolio/images/html5.svg' %}" alt="" width="34" height="34"><span>HTML5</span><small>Markup</small><span class="tool-arrow">↗</span></div>
+              <div class="tool-item"><img src="{% static 'portfolio/images/css3.svg' %}" alt="" width="34" height="34"><span>CSS3</span><small>Styling</small><span class="tool-arrow">↗</span></div>
+              <div class="tool-item"><img src="{% static 'portfolio/images/sqlite.svg' %}" alt="" width="34" height="34"><span>SQLite</span><small>Database</small><span class="tool-arrow">↗</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="toolkit-footer"><span>Made with curiosity.</span><span>Still room to grow <i aria-hidden="true">✳</i></span></div>
+      </div>
+    </section>
+
+
+    <section class="contact section-shell section-space" id="contact" aria-labelledby="contact-title">
+      <div class="section-kicker"><span>05</span><span class="kicker-rule"></span><span>THE NEXT GOOD THING STARTS HERE</span></div>
+      <div class="contact-grid">
+        <div class="contact-copy">
+          <p class="eyebrow">Say hello</p>
+          <h2 id="contact-title">Let’s make<br><em>something matter.</em></h2>
+          <p>Have an idea, a question, or just want to say hi? I’d love to hear from you.</p>
+          <a class="contact-email" href="mailto:dondonape6@gmail.com">dondonape6@gmail.com <span aria-hidden="true">↗</span></a>
+          <a class="contact-phone" href="tel:+639106925884">+63 910 692 5884</a>
+          <span class="contact-note"><i aria-hidden="true"></i> Open to conversations and new ideas</span>
+        </div>
+        <div class="contact-form-wrap">
+          {% if messages %}
+            {% for message in messages %}
+              <p class="form-notice form-notice-{{ message.tags }}" role="status">{{ message }}</p>
+            {% endfor %}
+          {% endif %}
+          {% if form_available %}
+            <form class="contact-form" method="post" action="{% url 'home' %}#contact" novalidate>
+              {% csrf_token %}
+              <div class="honeypot-field" aria-hidden="true">{{ contact_form.website }}</div>
+              <div class="field-row">
+                <div class="form-field">
+                  <label for="{{ contact_form.name.id_for_label }}">Your name</label>
+                  {{ contact_form.name }}
+                  {% for error in contact_form.name.errors %}<span class="field-error">{{ error }}</span>{% endfor %}
+                </div>
+                <div class="form-field">
+                  <label for="{{ contact_form.email.id_for_label }}">Your email</label>
+                  {{ contact_form.email }}
+                  {% for error in contact_form.email.errors %}<span class="field-error">{{ error }}</span>{% endfor %}
+                </div>
+              </div>
+              <div class="form-field">
+                <label for="{{ contact_form.message.id_for_label }}">A few words</label>
+                {{ contact_form.message }}
+                {% for error in contact_form.message.errors %}<span class="field-error">{{ error }}</span>{% endfor %}
+              </div>
+              {% if contact_form.website.errors %}
+                <p class="field-error" role="alert">We couldn’t send that message. Please try again.</p>
+              {% endif %}
+              <button class="button button-dark form-submit" type="submit">Send a little hello <span aria-hidden="true">↗</span></button>
+              <p class="form-footnote">Your note is saved, and I’ll be in touch.</p>
+            </form>
+          {% else %}
+            <div class="form-unavailable" role="status">
+              <span class="unavailable-icon" aria-hidden="true">↗</span>
+              <h3>The message form is on its way.</h3>
+              <p>Direct contact form messages need a persistent database to be safely received. Please email me in the meantime.</p>
+              <a class="text-link" href="mailto:dondonape6@gmail.com">Email Dondon <span aria-hidden="true">↗</span></a>
+            </div>
+          {% endif %}
+        </div>
+      </div>
+    </section>
+  </main>
+
+
+  <footer class="site-footer">
+    <div class="footer-inner section-shell">
+      <a class="wordmark footer-wordmark" href="#top" aria-label="Back to top">d<span>.</span>ape</a>
+      <span>Made with a little curiosity in Palawan.</span>
+      <a href="#top" class="back-to-top">Back to the top <span aria-hidden="true">↑</span></a>
+      <span class="footer-credit">© {% now "Y" %} Dondon Ape</span>
+    </div>
+  </footer>
+
+
+  <dialog class="project-dialog" aria-labelledby="dialog-title">
+    <button class="dialog-close" type="button" aria-label="Close project details">×</button>
+    <p class="eyebrow">A little more about the idea</p>
+    <h2 id="dialog-title"></h2>
+    <p class="dialog-copy"></p>
+    <button class="button button-dark dialog-done" type="button">Got it <span aria-hidden="true">↗</span></button>
+  </dialog>
+</body>
+</html>
